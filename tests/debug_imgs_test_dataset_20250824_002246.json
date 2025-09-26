@@ -1,0 +1,820 @@
+{
+  "metadata": {
+    "created_at": "2025-08-24T00:22:46.724565",
+    "total_tests": 45,
+    "debug_imgs_count": 45,
+    "description": "Test dataset with vision detection answers for all debug images"
+  },
+  "test_cases": [
+    {
+      "image_file": "table_NLH_Red_11_-_0_05___0_10_69_1755766336.png",
+      "image_path": "tests/debug/imgs/table_NLH_Red_11_-_0_05___0_10_69_1755766336.png",
+      "source": "debug_imgs_vision",
+      "board_cards": [
+        "8h",
+        "Kh",
+        "3s",
+        "9s",
+        "5d"
+      ],
+      "hero_cards": [
+        "2s",
+        "2d"
+      ],
+      "detection_success": true,
+      "timestamp": "2025-08-24T00:22:26.398797"
+    },
+    {
+      "image_file": "table_NLH_Red_11_-_0_05___0_10_69_1755766341.png",
+      "image_path": "tests/debug/imgs/table_NLH_Red_11_-_0_05___0_10_69_1755766341.png",
+      "source": "debug_imgs_vision",
+      "board_cards": [
+        "8h",
+        "Kh",
+        "3s",
+        "9s",
+        "5d"
+      ],
+      "hero_cards": [
+        "2s",
+        "2d"
+      ],
+      "detection_success": true,
+      "timestamp": "2025-08-24T00:22:27.173963"
+    },
+    {
+      "image_file": "table_NLH_Red_11_-_0_05___0_10_69_1755766347.png",
+      "image_path": "tests/debug/imgs/table_NLH_Red_11_-_0_05___0_10_69_1755766347.png",
+      "source": "debug_imgs_vision",
+      "board_cards": [
+        "8h",
+        "Kh",
+        "3s",
+        "9s",
+        "5d"
+      ],
+      "hero_cards": [
+        "-",
+        "-"
+      ],
+      "detection_success": true,
+      "timestamp": "2025-08-24T00:22:27.798766"
+    },
+    {
+      "image_file": "table_NLH_Red_11_-_0_05___0_10_69_1755766352.png",
+      "image_path": "tests/debug/imgs/table_NLH_Red_11_-_0_05___0_10_69_1755766352.png",
+      "source": "debug_imgs_vision",
+      "board_cards": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-"
+      ],
+      "hero_cards": [
+        "9c",
+        "8s"
+      ],
+      "detection_success": true,
+      "timestamp": "2025-08-24T00:22:27.933979"
+    },
+    {
+      "image_file": "table_NLH_Red_11_-_0_05___0_10_69_1755766372.png",
+      "image_path": "tests/debug/imgs/table_NLH_Red_11_-_0_05___0_10_69_1755766372.png",
+      "source": "debug_imgs_vision",
+      "board_cards": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-"
+      ],
+      "hero_cards": [
+        "9c",
+        "8s"
+      ],
+      "detection_success": true,
+      "timestamp": "2025-08-24T00:22:28.067903"
+    },
+    {
+      "image_file": "table_NLH_Red_11_-_0_05___0_10_69_1755766383.png",
+      "image_path": "tests/debug/imgs/table_NLH_Red_11_-_0_05___0_10_69_1755766383.png",
+      "source": "debug_imgs_vision",
+      "board_cards": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-"
+      ],
+      "hero_cards": [
+        "9c",
+        "8s"
+      ],
+      "detection_success": true,
+      "timestamp": "2025-08-24T00:22:28.242569"
+    },
+    {
+      "image_file": "table_NLH_Red_11_-_0_05___0_10_69_1755766395.png",
+      "image_path": "tests/debug/imgs/table_NLH_Red_11_-_0_05___0_10_69_1755766395.png",
+      "source": "debug_imgs_vision",
+      "board_cards": [
+        "7d",
+        "As",
+        "6c",
+        "-",
+        "-"
+      ],
+      "hero_cards": [
+        "9c",
+        "8s"
+      ],
+      "detection_success": true,
+      "timestamp": "2025-08-24T00:22:28.753629"
+    },
+    {
+      "image_file": "table_NLH_Red_11_-_0_05___0_10_69_1755766401.png",
+      "image_path": "tests/debug/imgs/table_NLH_Red_11_-_0_05___0_10_69_1755766401.png",
+      "source": "debug_imgs_vision",
+      "board_cards": [
+        "7d",
+        "As",
+        "6c",
+        "5s",
+        "-"
+      ],
+      "hero_cards": [
+        "9c",
+        "8s"
+      ],
+      "detection_success": true,
+      "timestamp": "2025-08-24T00:22:29.364306"
+    },
+    {
+      "image_file": "table_NLH_Red_11_-_0_05___0_10_69_1755766430.png",
+      "image_path": "tests/debug/imgs/table_NLH_Red_11_-_0_05___0_10_69_1755766430.png",
+      "source": "debug_imgs_vision",
+      "board_cards": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-"
+      ],
+      "hero_cards": [
+        "3s",
+        "3c"
+      ],
+      "detection_success": true,
+      "timestamp": "2025-08-24T00:22:29.500591"
+    },
+    {
+      "image_file": "table_NLH_Red_11_-_0_05___0_10_69_1755766444.png",
+      "image_path": "tests/debug/imgs/table_NLH_Red_11_-_0_05___0_10_69_1755766444.png",
+      "source": "debug_imgs_vision",
+      "board_cards": [
+        "Jc",
+        "4s",
+        "Js",
+        "-",
+        "-"
+      ],
+      "hero_cards": [
+        "3s",
+        "3c"
+      ],
+      "detection_success": true,
+      "timestamp": "2025-08-24T00:22:30.061501"
+    },
+    {
+      "image_file": "table_NLH_Red_11_-_0_05___0_10_69_1755766457.png",
+      "image_path": "tests/debug/imgs/table_NLH_Red_11_-_0_05___0_10_69_1755766457.png",
+      "source": "debug_imgs_vision",
+      "board_cards": [
+        "Jc",
+        "4s",
+        "Js",
+        "6h",
+        "Jd"
+      ],
+      "hero_cards": [
+        "3s",
+        "3c"
+      ],
+      "detection_success": true,
+      "timestamp": "2025-08-24T00:22:30.874711"
+    },
+    {
+      "image_file": "table_NLH_Red_11_-_0_05___0_10_69_1755766478.png",
+      "image_path": "tests/debug/imgs/table_NLH_Red_11_-_0_05___0_10_69_1755766478.png",
+      "source": "debug_imgs_vision",
+      "board_cards": [
+        "2d",
+        "2s",
+        "6c",
+        "-",
+        "-"
+      ],
+      "hero_cards": [
+        "-",
+        "-"
+      ],
+      "detection_success": true,
+      "timestamp": "2025-08-24T00:22:31.248797"
+    },
+    {
+      "image_file": "table_NLH_Red_11_-_0_05___0_10_69_1755766491.png",
+      "image_path": "tests/debug/imgs/table_NLH_Red_11_-_0_05___0_10_69_1755766491.png",
+      "source": "debug_imgs_vision",
+      "board_cards": [
+        "2d",
+        "2s",
+        "6c",
+        "8d",
+        "6d"
+      ],
+      "hero_cards": [
+        "-",
+        "-"
+      ],
+      "detection_success": true,
+      "timestamp": "2025-08-24T00:22:31.872357"
+    },
+    {
+      "image_file": "vision_table_NLH_Yellow_02_-_0_01___0_02_1755896216.png",
+      "image_path": "tests/debug/imgs/vision_table_NLH_Yellow_02_-_0_01___0_02_1755896216.png",
+      "source": "debug_imgs_vision",
+      "board_cards": [
+        "Qc",
+        "7h",
+        "3d",
+        "-",
+        "-"
+      ],
+      "hero_cards": [
+        "-",
+        "-"
+      ],
+      "detection_success": true,
+      "timestamp": "2025-08-24T00:22:32.265868"
+    },
+    {
+      "image_file": "vision_table_NLH_Yellow_02_-_0_01___0_02_1755896226.png",
+      "image_path": "tests/debug/imgs/vision_table_NLH_Yellow_02_-_0_01___0_02_1755896226.png",
+      "source": "debug_imgs_vision",
+      "board_cards": [
+        "Qc",
+        "7h",
+        "3d",
+        "2c",
+        "-"
+      ],
+      "hero_cards": [
+        "-",
+        "-"
+      ],
+      "detection_success": true,
+      "timestamp": "2025-08-24T00:22:32.802979"
+    },
+    {
+      "image_file": "vision_table_NLH_Yellow_02_-_0_01___0_02_1755896243.png",
+      "image_path": "tests/debug/imgs/vision_table_NLH_Yellow_02_-_0_01___0_02_1755896243.png",
+      "source": "debug_imgs_vision",
+      "board_cards": [
+        "Qc",
+        "7h",
+        "3d",
+        "2c",
+        "Jh"
+      ],
+      "hero_cards": [
+        "-",
+        "-"
+      ],
+      "detection_success": true,
+      "timestamp": "2025-08-24T00:22:33.581245"
+    },
+    {
+      "image_file": "vision_table_NLH_Yellow_02_-_0_01___0_02_1755896281.png",
+      "image_path": "tests/debug/imgs/vision_table_NLH_Yellow_02_-_0_01___0_02_1755896281.png",
+      "source": "debug_imgs_vision",
+      "board_cards": [
+        "3s",
+        "Qc",
+        "Jd",
+        "Jh",
+        "-"
+      ],
+      "hero_cards": [
+        "Ad",
+        "2s"
+      ],
+      "detection_success": true,
+      "timestamp": "2025-08-24T00:22:34.188951"
+    },
+    {
+      "image_file": "vision_table_NLH_Yellow_02_-_0_01___0_02_1755896333.png",
+      "image_path": "tests/debug/imgs/vision_table_NLH_Yellow_02_-_0_01___0_02_1755896333.png",
+      "source": "debug_imgs_vision",
+      "board_cards": [
+        "Kc",
+        "8s",
+        "Kd",
+        "-",
+        "-"
+      ],
+      "hero_cards": [
+        "9s",
+        "9h"
+      ],
+      "detection_success": true,
+      "timestamp": "2025-08-24T00:22:34.831899"
+    },
+    {
+      "image_file": "vision_table_NLH_Yellow_03_-_0_01___0_02_1755804540.png",
+      "image_path": "tests/debug/imgs/vision_table_NLH_Yellow_03_-_0_01___0_02_1755804540.png",
+      "source": "debug_imgs_vision",
+      "board_cards": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-"
+      ],
+      "hero_cards": [
+        "Ad",
+        "2d"
+      ],
+      "detection_success": true,
+      "timestamp": "2025-08-24T00:22:34.967443"
+    },
+    {
+      "image_file": "vision_table_NLH_Yellow_03_-_0_01___0_02_1755804550.png",
+      "image_path": "tests/debug/imgs/vision_table_NLH_Yellow_03_-_0_01___0_02_1755804550.png",
+      "source": "debug_imgs_vision",
+      "board_cards": [
+        "9h",
+        "6h",
+        "4h",
+        "-",
+        "-"
+      ],
+      "hero_cards": [
+        "Ad",
+        "2d"
+      ],
+      "detection_success": true,
+      "timestamp": "2025-08-24T00:22:35.468355"
+    },
+    {
+      "image_file": "vision_table_NLH_Yellow_03_-_0_01___0_02_1755804556.png",
+      "image_path": "tests/debug/imgs/vision_table_NLH_Yellow_03_-_0_01___0_02_1755804556.png",
+      "source": "debug_imgs_vision",
+      "board_cards": [
+        "9h",
+        "6h",
+        "4h",
+        "6s",
+        "-"
+      ],
+      "hero_cards": [
+        "Ad",
+        "2d"
+      ],
+      "detection_success": true,
+      "timestamp": "2025-08-24T00:22:36.113828"
+    },
+    {
+      "image_file": "vision_table_NLH_Yellow_03_-_0_01___0_02_1755988134.png",
+      "image_path": "tests/debug/imgs/vision_table_NLH_Yellow_03_-_0_01___0_02_1755988134.png",
+      "source": "debug_imgs_vision",
+      "board_cards": [
+        "4d",
+        "8c",
+        "4s",
+        "-",
+        "-"
+      ],
+      "hero_cards": [
+        "10d",
+        "2h"
+      ],
+      "detection_success": true,
+      "timestamp": "2025-08-24T00:22:36.793667"
+    },
+    {
+      "image_file": "vision_table_NLH_Yellow_04_-_0_01___0_02_1755816047.png",
+      "image_path": "tests/debug/imgs/vision_table_NLH_Yellow_04_-_0_01___0_02_1755816047.png",
+      "source": "debug_imgs_vision",
+      "board_cards": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-"
+      ],
+      "hero_cards": [
+        "-",
+        "4c"
+      ],
+      "detection_success": true,
+      "timestamp": "2025-08-24T00:22:36.875621"
+    },
+    {
+      "image_file": "vision_table_NLH_Yellow_04_-_0_01___0_02_1755816207.png",
+      "image_path": "tests/debug/imgs/vision_table_NLH_Yellow_04_-_0_01___0_02_1755816207.png",
+      "source": "debug_imgs_vision",
+      "board_cards": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-"
+      ],
+      "hero_cards": [
+        "-",
+        "10c"
+      ],
+      "detection_success": true,
+      "timestamp": "2025-08-24T00:22:36.951280"
+    },
+    {
+      "image_file": "vision_table_NLH_Yellow_04_-_0_01___0_02_1755816262.png",
+      "image_path": "tests/debug/imgs/vision_table_NLH_Yellow_04_-_0_01___0_02_1755816262.png",
+      "source": "debug_imgs_vision",
+      "board_cards": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-"
+      ],
+      "hero_cards": [
+        "Qc",
+        "Jc"
+      ],
+      "detection_success": true,
+      "timestamp": "2025-08-24T00:22:37.531444"
+    },
+    {
+      "image_file": "vision_table_NLH_Yellow_04_-_0_01___0_02_1755816330.png",
+      "image_path": "tests/debug/imgs/vision_table_NLH_Yellow_04_-_0_01___0_02_1755816330.png",
+      "source": "debug_imgs_vision",
+      "board_cards": [
+        "4d",
+        "9h",
+        "4c",
+        "-",
+        "-"
+      ],
+      "hero_cards": [
+        "-",
+        "-"
+      ],
+      "detection_success": true,
+      "timestamp": "2025-08-24T00:22:37.908260"
+    },
+    {
+      "image_file": "vision_table_NLH_Yellow_04_-_0_01___0_02_1755816360.png",
+      "image_path": "tests/debug/imgs/vision_table_NLH_Yellow_04_-_0_01___0_02_1755816360.png",
+      "source": "debug_imgs_vision",
+      "board_cards": [
+        "4d",
+        "9h",
+        "4c",
+        "Jd",
+        "6d"
+      ],
+      "hero_cards": [
+        "-",
+        "-"
+      ],
+      "detection_success": true,
+      "timestamp": "2025-08-24T00:22:38.529811"
+    },
+    {
+      "image_file": "vision_table_NLH_Yellow_04_-_0_01___0_02_1755816361.png",
+      "image_path": "tests/debug/imgs/vision_table_NLH_Yellow_04_-_0_01___0_02_1755816361.png",
+      "source": "debug_imgs_vision",
+      "board_cards": [
+        "4d",
+        "9h",
+        "4c",
+        "Jd",
+        "6d"
+      ],
+      "hero_cards": [
+        "-",
+        "-"
+      ],
+      "detection_success": true,
+      "timestamp": "2025-08-24T00:22:39.151429"
+    },
+    {
+      "image_file": "vision_table_NLH_Yellow_04_-_0_01___0_02_1755816377.png",
+      "image_path": "tests/debug/imgs/vision_table_NLH_Yellow_04_-_0_01___0_02_1755816377.png",
+      "source": "debug_imgs_vision",
+      "board_cards": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-"
+      ],
+      "hero_cards": [
+        "As",
+        "Ac"
+      ],
+      "detection_success": true,
+      "timestamp": "2025-08-24T00:22:39.342065"
+    },
+    {
+      "image_file": "vision_table_NLH_Yellow_04_-_0_01___0_02_1755816386.png",
+      "image_path": "tests/debug/imgs/vision_table_NLH_Yellow_04_-_0_01___0_02_1755816386.png",
+      "source": "debug_imgs_vision",
+      "board_cards": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-"
+      ],
+      "hero_cards": [
+        "As",
+        "Ac"
+      ],
+      "detection_success": true,
+      "timestamp": "2025-08-24T00:22:39.533283"
+    },
+    {
+      "image_file": "vision_table_NLH_Yellow_04_-_0_01___0_02_1755816429.png",
+      "image_path": "tests/debug/imgs/vision_table_NLH_Yellow_04_-_0_01___0_02_1755816429.png",
+      "source": "debug_imgs_vision",
+      "board_cards": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-"
+      ],
+      "hero_cards": [
+        "10d",
+        "5c"
+      ],
+      "detection_success": true,
+      "timestamp": "2025-08-24T00:22:39.725174"
+    },
+    {
+      "image_file": "vision_table_NLH_Yellow_04_-_0_01___0_02_1755816436.png",
+      "image_path": "tests/debug/imgs/vision_table_NLH_Yellow_04_-_0_01___0_02_1755816436.png",
+      "source": "debug_imgs_vision",
+      "board_cards": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-"
+      ],
+      "hero_cards": [
+        "-",
+        "-"
+      ],
+      "detection_success": true,
+      "timestamp": "2025-08-24T00:22:39.735857"
+    },
+    {
+      "image_file": "vision_table_NLH_Yellow_04_-_0_01___0_02_1755816469.png",
+      "image_path": "tests/debug/imgs/vision_table_NLH_Yellow_04_-_0_01___0_02_1755816469.png",
+      "source": "debug_imgs_vision",
+      "board_cards": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-"
+      ],
+      "hero_cards": [
+        "Kd",
+        "Js"
+      ],
+      "detection_success": true,
+      "timestamp": "2025-08-24T00:22:39.933869"
+    },
+    {
+      "image_file": "vision_table_NLH_Yellow_04_-_0_01___0_02_1755816500.png",
+      "image_path": "tests/debug/imgs/vision_table_NLH_Yellow_04_-_0_01___0_02_1755816500.png",
+      "source": "debug_imgs_vision",
+      "board_cards": [
+        "Jd",
+        "Js",
+        "8d",
+        "-",
+        "-"
+      ],
+      "hero_cards": [
+        "Kd",
+        "Js"
+      ],
+      "detection_success": true,
+      "timestamp": "2025-08-24T00:22:40.520066"
+    },
+    {
+      "image_file": "vision_table_NLH_Yellow_04_-_0_01___0_02_1755816545.png",
+      "image_path": "tests/debug/imgs/vision_table_NLH_Yellow_04_-_0_01___0_02_1755816545.png",
+      "source": "debug_imgs_vision",
+      "board_cards": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-"
+      ],
+      "hero_cards": [
+        "10s",
+        "8s"
+      ],
+      "detection_success": true,
+      "timestamp": "2025-08-24T00:22:40.663834"
+    },
+    {
+      "image_file": "vision_table_NLH_Yellow_04_-_0_01___0_02_1755816559.png",
+      "image_path": "tests/debug/imgs/vision_table_NLH_Yellow_04_-_0_01___0_02_1755816559.png",
+      "source": "debug_imgs_vision",
+      "board_cards": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-"
+      ],
+      "hero_cards": [
+        "Ac",
+        "8s"
+      ],
+      "detection_success": true,
+      "timestamp": "2025-08-24T00:22:40.799493"
+    },
+    {
+      "image_file": "vision_table_NLH_Yellow_04_-_0_01___0_02_1755816613.png",
+      "image_path": "tests/debug/imgs/vision_table_NLH_Yellow_04_-_0_01___0_02_1755816613.png",
+      "source": "debug_imgs_vision",
+      "board_cards": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-"
+      ],
+      "hero_cards": [
+        "Kd",
+        "2c"
+      ],
+      "detection_success": true,
+      "timestamp": "2025-08-24T00:22:41.324704"
+    },
+    {
+      "image_file": "vision_table_NLH_Yellow_04_-_0_01___0_02_1755816667.png",
+      "image_path": "tests/debug/imgs/vision_table_NLH_Yellow_04_-_0_01___0_02_1755816667.png",
+      "source": "debug_imgs_vision",
+      "board_cards": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-"
+      ],
+      "hero_cards": [
+        "8s",
+        "7h"
+      ],
+      "detection_success": true,
+      "timestamp": "2025-08-24T00:22:41.469778"
+    },
+    {
+      "image_file": "vision_table_NLH_Yellow_04_-_0_01___0_02_1755816682.png",
+      "image_path": "tests/debug/imgs/vision_table_NLH_Yellow_04_-_0_01___0_02_1755816682.png",
+      "source": "debug_imgs_vision",
+      "board_cards": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-"
+      ],
+      "hero_cards": [
+        "4s",
+        "4d"
+      ],
+      "detection_success": true,
+      "timestamp": "2025-08-24T00:22:41.608809"
+    },
+    {
+      "image_file": "vision_table_NLH_Yellow_04_-_0_01___0_02_1755816697.png",
+      "image_path": "tests/debug/imgs/vision_table_NLH_Yellow_04_-_0_01___0_02_1755816697.png",
+      "source": "debug_imgs_vision",
+      "board_cards": [
+        "5d",
+        "9d",
+        "3d",
+        "-",
+        "-"
+      ],
+      "hero_cards": [
+        "4s",
+        "4d"
+      ],
+      "detection_success": true,
+      "timestamp": "2025-08-24T00:22:42.144173"
+    },
+    {
+      "image_file": "vision_table_NLH_Yellow_04_-_0_01___0_02_1755816717.png",
+      "image_path": "tests/debug/imgs/vision_table_NLH_Yellow_04_-_0_01___0_02_1755816717.png",
+      "source": "debug_imgs_vision",
+      "board_cards": [
+        "5d",
+        "9d",
+        "3d",
+        "6s",
+        "?s"
+      ],
+      "hero_cards": [
+        "4s",
+        "4d"
+      ],
+      "detection_success": true,
+      "timestamp": "2025-08-24T00:22:44.631070"
+    },
+    {
+      "image_file": "vision_table_NLH_Yellow_04_-_0_01___0_02_1755816761.png",
+      "image_path": "tests/debug/imgs/vision_table_NLH_Yellow_04_-_0_01___0_02_1755816761.png",
+      "source": "debug_imgs_vision",
+      "board_cards": [
+        "6d",
+        "Kc",
+        "2c",
+        "-",
+        "-"
+      ],
+      "hero_cards": [
+        "-",
+        "-"
+      ],
+      "detection_success": true,
+      "timestamp": "2025-08-24T00:22:45.156075"
+    },
+    {
+      "image_file": "vision_table_NLH_Yellow_04_-_0_01___0_02_1755816780.png",
+      "image_path": "tests/debug/imgs/vision_table_NLH_Yellow_04_-_0_01___0_02_1755816780.png",
+      "source": "debug_imgs_vision",
+      "board_cards": [
+        "6d",
+        "Kc",
+        "2c",
+        "4s",
+        "4d"
+      ],
+      "hero_cards": [
+        "-",
+        "-"
+      ],
+      "detection_success": true,
+      "timestamp": "2025-08-24T00:22:45.939816"
+    },
+    {
+      "image_file": "vision_table_NLH_Yellow_05_-_0_01___0_02_1755910819.png",
+      "image_path": "tests/debug/imgs/vision_table_NLH_Yellow_05_-_0_01___0_02_1755910819.png",
+      "source": "debug_imgs_vision",
+      "board_cards": [
+        "5d",
+        "4h",
+        "Qs",
+        "Jd",
+        "Js"
+      ],
+      "hero_cards": [
+        "-",
+        "-"
+      ],
+      "detection_success": true,
+      "timestamp": "2025-08-24T00:22:46.560251"
+    },
+    {
+      "image_file": "vision_table_NLH_Yellow_05_-_0_01___0_02_1755910865.png",
+      "image_path": "tests/debug/imgs/vision_table_NLH_Yellow_05_-_0_01___0_02_1755910865.png",
+      "source": "debug_imgs_vision",
+      "board_cards": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-"
+      ],
+      "hero_cards": [
+        "Ah",
+        "?c"
+      ],
+      "detection_success": true,
+      "timestamp": "2025-08-24T00:22:46.724499"
+    }
+  ]
+}

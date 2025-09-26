@@ -1,0 +1,49 @@
+{
+  "roi": {
+    "width_ratio": 0.39,
+    "height_ratio": 0.18,
+    "anchor": "bottom_right"
+  },
+  "typing_bet_amount": {
+    "x_ratio": 0.818,
+    "y_ratio": 0.835,
+    "width_ratio": 0.07,
+    "height_ratio": 0.043
+  },
+  "fold_button": {
+    "x_ratio": 0.623,
+    "y_ratio": 0.896,
+    "width_ratio": 0.1,
+    "height_ratio": 0.08
+  },
+  "check_button": {
+    "x_ratio": 0.758,
+    "y_ratio": 0.896,
+    "width_ratio": 0.1,
+    "height_ratio": 0.08
+  },
+  "raise_button": {
+    "x_ratio": 0.88,
+    "y_ratio": 0.896,
+    "width_ratio": 0.1,
+    "height_ratio": 0.08
+  },
+  "hsv_active": {
+    "h": [0, 255],
+    "s": [120, 255],
+    "v": [140, 255]
+  },
+  "active_ratio_threshold": 0.05,
+  "template": {
+    "enabled": true,
+    "directory": "assets/templates",
+    "threshold": 0.75,
+    "scales": [0.85, 1.0, 1.15]
+  },
+  "smoothing": {
+    "window_size": 3,
+    "positives_to_true": 2,
+    "negatives_to_false": 2
+  }
+}
+

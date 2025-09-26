@@ -1,0 +1,78 @@
+{
+  "metadata": {
+    "created_at": "2025-08-24T00:18:09.569135",
+    "total_tests": 4,
+    "debug_imgs_count": 4,
+    "description": "Test dataset with known answers for debug images only"
+  },
+  "test_cases": [
+    {
+      "image_file": "vision_table_NLH_Yellow_02_-_0_01___0_02_1755896226.png",
+      "image_path": "tests/debug/imgs/vision_table_NLH_Yellow_02_-_0_01___0_02_1755896226.png",
+      "source": "debug_imgs_known",
+      "board_cards": [
+        "Qc",
+        "7h",
+        "3d",
+        "2c",
+        "-"
+      ],
+      "hero_cards": [
+        "-",
+        "-"
+      ],
+      "timestamp": "2025-08-24T00:18:09.569056"
+    },
+    {
+      "image_file": "vision_table_NLH_Yellow_03_-_0_01___0_02_1755988134.png",
+      "image_path": "tests/debug/imgs/vision_table_NLH_Yellow_03_-_0_01___0_02_1755988134.png",
+      "source": "debug_imgs_known",
+      "board_cards": [
+        "4d",
+        "8c",
+        "4s",
+        "-",
+        "-"
+      ],
+      "hero_cards": [
+        "10d",
+        "2h"
+      ],
+      "timestamp": "2025-08-24T00:18:09.569080"
+    },
+    {
+      "image_file": "vision_table_NLH_Yellow_04_-_0_01___0_02_1755816262.png",
+      "image_path": "tests/debug/imgs/vision_table_NLH_Yellow_04_-_0_01___0_02_1755816262.png",
+      "source": "debug_imgs_known",
+      "board_cards": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-"
+      ],
+      "hero_cards": [
+        "Qc",
+        "Jc"
+      ],
+      "timestamp": "2025-08-24T00:18:09.569087"
+    },
+    {
+      "image_file": "vision_table_NLH_Yellow_04_-_0_01___0_02_1755816500.png",
+      "image_path": "tests/debug/imgs/vision_table_NLH_Yellow_04_-_0_01___0_02_1755816500.png",
+      "source": "debug_imgs_known",
+      "board_cards": [
+        "10d",
+        "10s",
+        "8d",
+        "-",
+        "-"
+      ],
+      "hero_cards": [
+        "Kd",
+        "Js"
+      ],
+      "timestamp": "2025-08-24T00:18:09.569101"
+    }
+  ]
+}

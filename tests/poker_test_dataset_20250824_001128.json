@@ -1,0 +1,232 @@
+{
+  "metadata": {
+    "created_at": "2025-08-24T00:11:28.613043",
+    "total_tests": 13,
+    "debug_imgs_count": 3,
+    "error_imgs_count": 10,
+    "description": "Test dataset with known answers for debug images and manual answers for error images"
+  },
+  "test_cases": [
+    {
+      "image_file": "vision_table_NLH_Yellow_03_-_0_01___0_02_1755988134.png",
+      "image_path": "tests/debug/imgs/vision_table_NLH_Yellow_03_-_0_01___0_02_1755988134.png",
+      "source": "debug_imgs_known",
+      "board_cards": [
+        "4d",
+        "8c",
+        "4s",
+        "-",
+        "-"
+      ],
+      "hero_cards": [
+        "10d",
+        "2h"
+      ],
+      "timestamp": "2025-08-24T00:08:31.406306"
+    },
+    {
+      "image_file": "vision_table_NLH_Yellow_04_-_0_01___0_02_1755816262.png",
+      "image_path": "tests/debug/imgs/vision_table_NLH_Yellow_04_-_0_01___0_02_1755816262.png",
+      "source": "debug_imgs_known",
+      "board_cards": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-"
+      ],
+      "hero_cards": [
+        "Qc",
+        "Jc"
+      ],
+      "timestamp": "2025-08-24T00:08:31.406327"
+    },
+    {
+      "image_file": "vision_table_NLH_Yellow_04_-_0_01___0_02_1755816500.png",
+      "image_path": "tests/debug/imgs/vision_table_NLH_Yellow_04_-_0_01___0_02_1755816500.png",
+      "source": "debug_imgs_known",
+      "board_cards": [
+        "10d",
+        "10s",
+        "8d",
+        "-",
+        "-"
+      ],
+      "hero_cards": [
+        "Kd",
+        "Js"
+      ],
+      "timestamp": "2025-08-24T00:08:31.406356"
+    },
+    {
+      "image_file": "ocr_error_20250823_195439_board_slot_2_?s.png",
+      "image_path": "tests/error/ocr_error_20250823_195439_board_slot_2_?s.png",
+      "source": "error_manual",
+      "board_cards": [
+        "2c",
+        "Js",
+        "Qc",
+        "-",
+        "-"
+      ],
+      "hero_cards": [
+        "-",
+        "-"
+      ],
+      "timestamp": "2025-08-24T00:09:06.712454"
+    },
+    {
+      "image_file": "ocr_error_20250823_195445_board_slot_2_?s.png",
+      "image_path": "tests/error/ocr_error_20250823_195445_board_slot_2_?s.png",
+      "source": "error_manual",
+      "board_cards": [
+        "2c",
+        "Js",
+        "Qc",
+        "-",
+        "-"
+      ],
+      "hero_cards": [
+        "-",
+        "-"
+      ],
+      "timestamp": "2025-08-24T00:09:24.755949"
+    },
+    {
+      "image_file": "ocr_error_20250823_195450_board_slot_2_?s.png",
+      "image_path": "tests/error/ocr_error_20250823_195450_board_slot_2_?s.png",
+      "source": "error_manual",
+      "board_cards": [
+        "2c",
+        "Js",
+        "Qc",
+        "-",
+        "-"
+      ],
+      "hero_cards": [
+        "-",
+        "-"
+      ],
+      "timestamp": "2025-08-24T00:09:35.320273"
+    },
+    {
+      "image_file": "ocr_error_20250823_195509_board_slot_3_?c.png",
+      "image_path": "tests/error/ocr_error_20250823_195509_board_slot_3_?c.png",
+      "source": "error_manual",
+      "board_cards": [
+        "Ad",
+        "Ah",
+        "Jc",
+        "-",
+        "-"
+      ],
+      "hero_cards": [
+        "Ac",
+        "6h"
+      ],
+      "timestamp": "2025-08-24T00:09:52.174458"
+    },
+    {
+      "image_file": "ocr_error_20250823_195526_board_slot_3_?c_board_slot_4_?s.png",
+      "image_path": "tests/error/ocr_error_20250823_195526_board_slot_3_?c_board_slot_4_?s.png",
+      "source": "error_manual",
+      "board_cards": [
+        "Ad",
+        "Ah",
+        "Jc",
+        "Js",
+        "-"
+      ],
+      "hero_cards": [
+        "Ac",
+        "6h"
+      ],
+      "timestamp": "2025-08-24T00:10:05.920594"
+    },
+    {
+      "image_file": "ocr_error_20250823_195532_board_slot_3_?c_board_slot_4_?s.png",
+      "image_path": "tests/error/ocr_error_20250823_195532_board_slot_3_?c_board_slot_4_?s.png",
+      "source": "error_manual",
+      "board_cards": [
+        "Ad",
+        "Ah",
+        "Jc",
+        "Js",
+        "-"
+      ],
+      "hero_cards": [
+        "Ac",
+        "6h"
+      ],
+      "timestamp": "2025-08-24T00:10:20.765315"
+    },
+    {
+      "image_file": "ocr_error_20250823_195633_board_slot_1_?s.png",
+      "image_path": "tests/error/ocr_error_20250823_195633_board_slot_1_?s.png",
+      "source": "error_manual",
+      "board_cards": [
+        "Js",
+        "8s",
+        "6s",
+        "10s",
+        "-"
+      ],
+      "hero_cards": [
+        "Kh",
+        "2s"
+      ],
+      "timestamp": "2025-08-24T00:10:35.029950"
+    },
+    {
+      "image_file": "ocr_error_20250823_195639_board_slot_1_?s.png",
+      "image_path": "tests/error/ocr_error_20250823_195639_board_slot_1_?s.png",
+      "source": "error_manual",
+      "board_cards": [
+        "Js",
+        "8s",
+        "6s",
+        "10s",
+        "-"
+      ],
+      "hero_cards": [
+        "Kh",
+        "2s"
+      ],
+      "timestamp": "2025-08-24T00:10:52.421012"
+    },
+    {
+      "image_file": "ocr_error_20250823_195645_board_slot_1_?s.png",
+      "image_path": "tests/error/ocr_error_20250823_195645_board_slot_1_?s.png",
+      "source": "error_manual",
+      "board_cards": [
+        "Js",
+        "8s",
+        "6s",
+        "10s",
+        "10h"
+      ],
+      "hero_cards": [
+        "Kh",
+        "2s"
+      ],
+      "timestamp": "2025-08-24T00:11:10.553501"
+    },
+    {
+      "image_file": "ocr_error_20250823_195651_board_slot_1_?s.png",
+      "image_path": "tests/error/ocr_error_20250823_195651_board_slot_1_?s.png",
+      "source": "error_manual",
+      "board_cards": [
+        "Js",
+        "8s",
+        "6s",
+        "10s",
+        "10h"
+      ],
+      "hero_cards": [
+        "Kh",
+        "2s"
+      ],
+      "timestamp": "2025-08-24T00:11:28.612727"
+    }
+  ]
+}

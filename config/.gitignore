@@ -1,0 +1,5 @@
+# Ignore API keys and sensitive config files
+api_keys.py
+*.key
+*.secret
+.env

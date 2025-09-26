@@ -1,0 +1,10 @@
+OCR Error Detection Report
+Timestamp: 20250823_195445
+Image: ocr_error_20250823_195445_board_slot_2_?s.png
+Errors found: 1
+
+Board cards: ['2c', '?s', 'Qc', '', '']
+Hero cards: ['', '']
+
+Error details:
+  - board_slot_2_?s

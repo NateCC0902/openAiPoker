@@ -1,0 +1,10 @@
+OCR Error Detection Report
+Timestamp: 20250823_195645
+Image: ocr_error_20250823_195645_board_slot_1_?s.png
+Errors found: 1
+
+Board cards: ['?s', '8s', '6s', '10s', '10h']
+Hero cards: ['Kh', '2s']
+
+Error details:
+  - board_slot_1_?s

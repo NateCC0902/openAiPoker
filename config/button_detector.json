@@ -1,0 +1,55 @@
+{
+  "button_detection": {
+    "yellow_h_min": 20,
+    "yellow_h_max": 30,
+    "yellow_s_min": 100,
+    "yellow_v_min": 130,
+    "min_area": 50,
+    "max_area": 2000,
+    "circularity_threshold": 0.6
+  },
+  "player_positions": [
+    {
+      "name": "position_1",
+      "x": 0.437,
+      "y": 0.247,
+      "w": 0.035,
+      "h": 0.045
+    },
+    {
+      "name": "position_2",
+      "x": 0.76,
+      "y": 0.305,
+      "w": 0.035,
+      "h": 0.045
+    },
+    {
+      "name": "position_3",
+      "x": 0.76,
+      "y": 0.65,
+      "w": 0.035,
+      "h": 0.045
+    },
+    {
+      "name": "position_4",
+      "x": 0.415,
+      "y": 0.678,
+      "w": 0.035,
+      "h": 0.045
+    },
+    {
+      "name": "position_5",
+      "x": 0.20,
+      "y": 0.65,
+      "w": 0.035,
+      "h": 0.045
+    },
+    {
+      "name": "position_6",
+      "x": 0.20,
+      "y": 0.305,
+      "w": 0.035,
+      "h": 0.045
+    }
+  ]
+}

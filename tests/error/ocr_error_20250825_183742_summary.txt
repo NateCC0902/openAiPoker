@@ -1,0 +1,10 @@
+OCR Error Detection Report
+Timestamp: 20250825_183742
+Image: ocr_error_20250825_183742_board_slot_2_?c.png
+Errors found: 1
+
+Board cards: ['9c', '?c', '6s', '', '']
+Hero cards: ['', '']
+
+Error details:
+  - board_slot_2_?c

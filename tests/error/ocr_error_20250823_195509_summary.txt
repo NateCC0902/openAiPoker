@@ -1,0 +1,10 @@
+OCR Error Detection Report
+Timestamp: 20250823_195509
+Image: ocr_error_20250823_195509_board_slot_3_?c.png
+Errors found: 1
+
+Board cards: ['Ad', 'Ah', '?c', '', '']
+Hero cards: ['Ac', '6h']
+
+Error details:
+  - board_slot_3_?c
